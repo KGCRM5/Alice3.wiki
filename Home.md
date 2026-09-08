@@ -5,6 +5,28 @@
 
 2) Planejamento da Implementação
 
+- Objetos da cena:
+
+Ilha (terreno) com uma doca — modelo/objeto estático de cenário
+Água (plano/textura) ao redor da ilha
+Gato — já com a animação de Andar(walk) implementada (patas com turns defasados + move do corpo)
+Peixe 1 — o que pula da água no quadro 3
+Peixe 2 — o que aparece no quadro 1
+
+- Método(s) para criar:
+
+Método andar do gato, para um andar mais complexo
+
+- Estrutura geral
+
+Cena 1: 
+
+Cena 2:
+
+Cena 3:
+
+Cena 4:
+
 
 3) Link para o Arquivo do projeto do Alice
 
